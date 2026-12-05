@@ -1,7 +1,7 @@
 // Service Worker: الموقع يفتح حتى بدون إنترنت.
 // - الصفحة: network-first بمهلة 4 ثواني (لو النت بطيء/واقف يفتح من الكاش فوراً).
 // - مكتبات CDN: بتتخزن وقت التثبيت (قبل أول فصل للنت) وبعدين cache-first.
-const CACHE = 'nagar-chem-v4';
+const CACHE = 'nagar-chem-v5';
 const ASSETS = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 const CDN_URLS = [
   'https://cdn.tailwindcss.com/3.4.1',
