@@ -1,11 +1,15 @@
 // Service Worker: الموقع يفتح حتى بدون إنترنت.
 // - الصفحة: network-first بمهلة 4 ثواني (لو النت بطيء/واقف يفتح من الكاش فوراً).
 // - مكتبات CDN: بتتخزن وقت التثبيت (قبل أول فصل للنت) وبعدين cache-first.
-const CACHE = 'nagar-chem-v3';
+const CACHE = 'nagar-chem-v4';
 const ASSETS = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 const CDN_URLS = [
   'https://cdn.tailwindcss.com/3.4.1',
   'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css',
+  // خطوط أيقونات Font Awesome (من غيرها الأيقونات تختفي أوفلاين لو الزيارة الأولى كانت قصيرة)
+  'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-solid-900.woff2',
+  'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-regular-400.woff2',
+  'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-brands-400.woff2',
   'https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js',
   'https://cdn.jsdelivr.net/npm/html5-qrcode@2.3.8/html5-qrcode.min.js',
   'https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js',
